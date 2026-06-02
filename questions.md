@@ -4,8 +4,6 @@ Q: Pydantic是啥？
 
 Q: tenacity是啥？
 
-Q: Runnable 是 LangChain 最重要的抽象, Runnable接口用法？
-
 Q：LCEL（LangChain Expression Language）是啥？
 
 Q: hook 系统原理
@@ -32,3 +30,5 @@ Q: Middleware 中间件是 v1 王牌, 讲讲原理
 Q: 解释多模型 ToolCall 兼容性问题的底层原理
 
 Q: v1的官方压缩方案SummarizationMiddleware详解
+
+Q: 假设你是一个自身langchain/langgraph专家，你现在要来面试我，请给我提出多轮问题，我来跟你对答
